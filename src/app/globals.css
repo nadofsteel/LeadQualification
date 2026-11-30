@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #1d4ed8;
+  --color-brand-dark: #1e3a8a;
+}
+
+body {
+  background: #f6f7f9;
+  color: #111827;
+}
+
+dialog::backdrop {
+  background: rgb(15 23 42 / 0.45);
+}
